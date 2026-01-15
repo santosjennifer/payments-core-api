@@ -1,0 +1,12 @@
+spring:
+   application:
+      name: payments-core-api
+      
+   datasource:
+      url: jdbc:postgresql://localhost:5433/paymentsdb
+      username: root
+      password: admin123
+
+   jpa:
+      hibernate:
+         ddl-auto: update
